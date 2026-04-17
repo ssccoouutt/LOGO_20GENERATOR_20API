@@ -3,7 +3,7 @@ import requests
 
 app = Flask(__name__)
 
-DEVELOPER = "@ab_devs"
+DEVELOPER = "@techzonex"
 
 @app.route("/")
 def home():
